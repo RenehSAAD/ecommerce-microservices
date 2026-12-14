@@ -1,0 +1,5 @@
+message:
+  service: "catalogue-service configuré par le Config Server"
+logging:
+  level:
+    com.ecommerce.catalogue: DEBUG

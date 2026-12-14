@@ -1,0 +1,5 @@
+message:
+  service: "paiement-service configuré par le Config Server"
+logging:
+  level:
+    com.ecommerce.paiement: DEBUG

@@ -1,0 +1,5 @@
+message:
+  service: "commande-service configuré par le Config Server"
+logging:
+  level:
+    com.ecommerce.commande: DEBUG
