@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: catalogue-service
-          image: catalogue-service:1.0
+          image: renehsaad/catalogue-service:1.0
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8081
@@ -48,7 +48,7 @@ spec:
             httpGet:
               path: /actuator/health/liveness
               port: 8081
-            initialDelaySeconds: 80
+            initialDelaySeconds: 180
             periodSeconds: 15
             failureThreshold: 5
           resources:
@@ -56,7 +56,7 @@ spec:
               memory: "256Mi"
               cpu: "100m"
             limits:
-              memory: "512Mi"
+              memory: "768Mi"
 ---
 apiVersion: v1
 kind: Service

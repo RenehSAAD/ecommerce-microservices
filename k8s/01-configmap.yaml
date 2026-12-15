@@ -7,3 +7,4 @@ data:
   EUREKA_CLIENT_SERVICEURL_DEFAULTZONE: "http://discovery-service:8761/eureka/"
   SPRING_CONFIG_IMPORT: "optional:configserver:http://config-service:8888"
   EUREKA_HOSTNAME: "discovery-service"
+  JAVA_TOOL_OPTIONS: "-XX:MaxRAMPercentage=60"
